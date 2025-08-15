@@ -1,0 +1,75 @@
+{
+  "nav": {
+    "name":"تريندي", 
+    "home": "الرئيسية",
+    "categories": "الفئات",
+    "brands": "الماركات",
+    "products": "المنتجات",
+    "cart": "عربة التسوق",
+    "register": "تسجيل",
+    "login": "دخول",
+    "signout": "تسجيل الخروج",
+    "langButton": "English",
+     "favorite":"المفضلة"
+         },
+ 
+    "footer": {
+      "appTitle": "احصل على  تريندي اب ",
+      "appDescription": "سوف نرسل لك رابطًا لتحميل التطبيق",
+      "placeholder": "ادخل بريدك الإلكتروني",
+      "button": "مشاركة رابط التطبيق",
+      "paymentTitle": "طرق الدفع",
+      "downloadTitle": "اطلب توصيلات مع تريندي ",
+      "social": {
+            "facebook": "فيسبوك",
+            "tiktok": "تيك توك",
+            "youtube": "يوتيوب",
+            "instagram": "انستجرام",
+            "snapchat": "سناب شات"
+      
+                }
+  
+              },
+              "submit":"سجل",
+
+    "login":{
+    "smartLogin": "تسجيل الدخول ",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "onlyGmailAccepted": "يُسمح فقط بـ Gmail",
+    "mustIncludeLetterAndNumber": "يجب أن تحتوي علي ست احرف او ارقام  ع الاقل ",
+    "signInSuccess": "تم تسجيل الدخول بنجاح 🎉",
+    "signIn": "تسجيل الدخول",
+    "forgetPassword": "هل نسيت كلمة المرور؟",
+    "notHaveAccount": "ليس لديك حساب؟",
+    "signUp": "إنشاء حساب",
+    "errorMessag":" خطا ف الايميل او كلمة المرور او غير مسجل " 
+           },
+
+
+
+    "register": {
+    "smartRegister": "إنشاء حساب جديد",
+    "fullName":"الاسم ب الكامل",
+    "fullNameError": "لا يجب ان يحتوي الاسم الكامل ع اقل من  3 حروف ",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "confirmPassword": "تأكيد كلمة المرور",
+    "phone": "رقم الهاتف",
+    "onlyGmailAccepted": "يُسمح فقط بعناوين Gmail.",
+    "mustIncludeLetterAndNumber": "يجب أن تحتوي كلمة المرور على حرف ورقم على الأقل.",
+    "onlyEgyptian": "يُسمح فقط بأرقام مصرية صحيحة.",
+    "signUp": "تسجيل حساب",
+    "signUpSuccess": "تم إنشاء الحساب بنجاح 🎉",
+    "alreadyHaveAccount": "هل لديك حساب بالفعل؟",
+    "signIn": "تسجيل الدخول",
+    "matchPassword":"تاكد من تطابق كلمة المرور و تاكيد كلمة المرور"
+  },
+  "forgot":{
+    "resetCode":"رمز اعادة التعيين",
+    "userNotHaveAccount":""
+  }
+
+
+}
+  
